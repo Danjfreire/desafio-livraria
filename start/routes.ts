@@ -13,6 +13,7 @@ const CategoriesController = () => import('#controllers/categories_controller')
 const BooksController = () => import('#controllers/books_controller')
 const CountriesController = () => import('#controllers/countries_controller')
 const StatesController = () => import('#controllers/states_controller')
+const PurchasesController = () => import('#controllers/purchases_controller')
 
 // Author routes
 router.post('authors', [AuthorsController, 'create'])
@@ -30,3 +31,6 @@ router.post('countries', [CountriesController, 'create'])
 
 // State routes
 router.post('states', [StatesController, 'create'])
+
+// Purchase routes
+router.post('purchases', [PurchasesController, 'create'])
